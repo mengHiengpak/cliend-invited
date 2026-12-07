@@ -1,0 +1,10 @@
+{
+  "description": "Create stunning digital wedding invitations with interactive features like RSVP management, countdown timers, and a guest book, all optimized for mobile.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

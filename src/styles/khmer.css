@@ -1,0 +1,23 @@
+/* Font stacks: Latin font first, Khmer font as fallback (and vice-versa in km mode) */
+:root {
+  --font-display: 'Playfair Display', 'Noto Serif Khmer', serif;
+  --font-body: 'Plus Jakarta Sans', 'Noto Sans Khmer', sans-serif;
+}
+
+html[lang="km"] {
+  --font-display: 'Noto Serif Khmer', 'Playfair Display', serif;
+  --font-body: 'Noto Sans Khmer', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Khmer script needs taller lines (stacked subscripts / vowels) and must not be
+   letter-spaced or upper-cased, which breaks the glyph clusters. */
+html[lang="km"] body * {
+  letter-spacing: normal;
+  text-transform: none;
+  line-height: 1.7;
+}
+html[lang="km"] h1,
+html[lang="km"] h2,
+html[lang="km"] h3 {
+  line-height: 1.5;
+}
